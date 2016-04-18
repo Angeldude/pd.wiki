@@ -8,3 +8,9 @@ clone this repo:
 
 `git clone --recursive git://github.com/pd-l2ork/pd.git pd-l2ork`
 
+or:
+
+`git stash && git pull && git pull --recurse-submodules && git submodule update --recursive`
+
+to update the snapshot. Then run the `tar_em_up.sh script.` Should be all.
+
