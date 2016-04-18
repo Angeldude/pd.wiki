@@ -17,4 +17,5 @@ to update the snapshot. Then run the `tar_em_up.sh script.` Should be all.
 
 
 **1. Use qjackctl to configure and start JACK server with real-time privileges**
+
 **2. Start pd-l2ork (or pd-l2ork-k12) using the shortcut from the application menu**
